@@ -30,6 +30,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 12px 40px;
+    opacity: 90%;
 }
 
 .navbar .logo {
