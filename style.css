@@ -1,0 +1,173 @@
+
+.logo {
+    width: 200px;
+    height: 50px;
+    /* background-color: greenyellow; */
+        background-image: linear-gradient(45deg,red, blue);
+    /* margin: auto; */
+    text-align: center;
+    border-radius: 33px;
+    padding-top: 7px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f3f8f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+.navbar {
+    background-color: #264653;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    
+}
+.navbar ul li{
+    width: 80px;
+    background-color: black;
+    text-align: center;
+    padding-top: 7px;
+    border-radius: 20px;
+    height: 40px;
+}
+
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    
+    width: 60px;
+    
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #2a9d8f;
+}
+
+
+header {
+    background-color: #2a9d8f;
+    color: white;
+    text-align: center;
+    padding: 40px 10px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    
+}
+
+
+.content {
+    padding: 30px;
+}
+
+.content h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #264653;
+    
+}
+
+.tip-card {
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 10px;
+    max-width: 600px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.tip-card:hover {
+    transform: scale(1.02);
+}
+
+.tip-card h3 {
+    color: #2a9d8f;
+    margin-bottom: 5px;
+}
+
+
+.travel-modes {
+    text-align: center;
+    padding: 30px;
+    background-color: #eaf6f3;
+}
+
+.travel-modes h2 {
+    color: #264653;
+    margin-bottom: 20px;
+}
+
+.mode {
+    display: inline-block;
+    margin: 15px;
+    text-align: center;
+}
+
+.mode img {
+    width: 60px;
+    height: 60px;
+}
+
+.mode p {
+    margin-top: 8px;
+    font-weight: 600;
+    color: #2a9d8f;
+}
+
+
+footer {
+    background-color: #264653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+#car{
+    border-radius: 50px;
+}
+#flight{
+    border-radius: 50px;
+}
+#train{
+    border-radius: 50px;
+}
+nav{
+    position: sticky;
+    top: 0%;
+
+}
+#budget{
+    margin-left: 269px;
+    /* position: relative; */
+    /* padding-top: 100px; */
+    /* box-sizing: border-box; */
+    border-radius: 25px;
+    
+}
